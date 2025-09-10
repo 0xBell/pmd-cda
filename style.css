@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #d4f4c7 0%, #f9e4b7 100%);
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #16a34a 0%, #f97316 100%);
+}
+
+.hero-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.3'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.scroll-smooth {
+    scroll-behavior: smooth;
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.stats-counter {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #dc2626;
+}
+
+.section-divider {
+    height: 4px;
+    background: linear-gradient(90deg, #16a34a, #f97316, #7c3aed);
+    border-radius: 2px;
+    width: 80px;
+    margin: 0 auto 2rem;
+}
+
+.draggable {
+    cursor: move;
+    user-select: none;
+}
+
+.dropzone {
+    border: 2px dashed #fff;
+    padding: 1rem;
+    min-height: 100px;
+    border-radius: 8px;
+}
+
+.dropzone.correct {
+    background: rgba(0, 255, 0, 0.2);
+}
+
+.dropzone.incorrect {
+    background: rgba(255, 0, 0, 0.2);
+}
